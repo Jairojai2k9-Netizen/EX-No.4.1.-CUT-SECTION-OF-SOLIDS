@@ -1,48 +1,47 @@
-# EX No.4.1. CUT SECTION OF SOLIDS
-## DATE:
+EX No.4.1. CUT SECTION OF SOLIDS
 
-## AIM
-To create the solid model from given drawing and section the solid model
+AIM
 
-## REQUIREMENTS: 
-1. Autodesk fusion 360
-2. Windows 10
-3.16 GB of RAM (integrated graphics recommend 1 GB or more)
-4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
+To develop a three-dimensional solid model from the given drawing and perform the sectional operation to examine its internal features using Autodesk Fusion 360.
 
-## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+REQUIREMENTS
 
-![image](https://user-images.githubusercontent.com/113594316/198825274-c6a8d3ee-fb19-4641-b915-8d2e000c40a8.png)
+1. Autodesk Fusion 360 software.
+2. Windows 10 operating system.
+3. 16 GB RAM (integrated graphics with 1 GB or more recommended).
+4. Internet connection with a download speed of at least 2.5 Mbps and an upload speed of 500 Kbps.
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+PROCEDURE
 
-![image](https://user-images.githubusercontent.com/113594316/198825282-0d3de4b8-b6d9-446a-ae2a-461955057399.png)
+1. Open Autodesk Fusion 360 and create a new design file. Select the Create Sketch command to start preparing the required geometry.
 
-5.	Use inspect feature to measure the dimensions of sketch.
+2. Choose a suitable reference plane according to the orientation of the given drawing. This plane will be used as the base for creating the initial sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198825301-194365b4-69d2-42ad-8545-a68d3ca1f442.png)
+3. Draw the required profile using sketching commands such as Line, Circle, Arc, Rectangle and Polygon. Follow the given dimensions and shape while constructing the sketch.
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+4. Make the necessary corrections to the drawn profile using modification tools such as Trim, Mirror, Move and other available editing commands.
 
-![image](https://user-images.githubusercontent.com/113594316/198825314-b90f6aba-da26-4f0d-8d61-a03e8ad0d765.png)
+5. Use the Inspect feature to measure the sketch and confirm that the required dimensions are correctly maintained.
 
-7.Use extrude option to convert 3D model from sketch
+6. After completing the sketch, select Finish Sketch to close the sketching environment and proceed with creating the solid model.
 
-![image](https://user-images.githubusercontent.com/113594316/198825328-205fac21-1322-4d67-894b-6fd92e454e26.png)
+7. Use the Extrude command to convert the selected two-dimensional profile into a three-dimensional solid. Specify the required distance to obtain the desired shape.
 
-8.Use revolve option to convert 2D to 3D.
+8. Apply the Revolve command wherever required to generate the three-dimensional form by rotating the selected sketch profile around a specified axis.
 
-![image](https://user-images.githubusercontent.com/113594316/198825337-455049de-f053-48b8-9dd0-ebeb189c0dde.png)
+9. After completing the solid model, use the sectional view feature to examine the internal structure of the component. Select an appropriate cutting plane to display the cross-sectional portion of the solid.
 
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198825351-b514a4e7-06af-4ee0-8197-e8267749f8a8.png)
+INPUT
 
-## OUTPUT:
+<img width="1081" height="754" alt="Screenshot 2026-12-06 181531" src="https://github.com/user-attachments/assets/a9b34bd0-da6e-467a-951d-ec5bf4ba45a4" />
 
-## RESULT:
 
-Thus, the cut section for solid model is created.
+OUTPUT
 
+<img width="792" height="650" alt="Screenshot 2026-12-08 183226" src="https://github.com/user-attachments/assets/648c1714-0a94-4ed0-b552-744d7af1c98d" />
+
+The completed solid model with its sectional representation.
+
+RESULT
+
+Thus, the given solid model was successfully created and its sectional view was obtained using Autodesk Fusion 360 software.
